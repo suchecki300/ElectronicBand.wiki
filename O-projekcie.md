@@ -1,0 +1,1 @@
+Celem projektu jest stworzenie aplikacji na platformę Android, specjalnie dostosowanej do elektroników hobbystów. Aplikacja ma pomagać w codziennych zmaganiach się z trudnościami jakie napotyka podczas pracy każdy elektronik. Ma ułatwiać pracę i sprawiać, że zmagania z elektroniką będą przyjemniejsze i prostsze. W jednym miejscu będziemy mieli ogromny zbiór wiedzy. 
