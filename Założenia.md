@@ -9,3 +9,5 @@ Aplikacja składać się będzie z szeregu modułów, a użytkownik będzie mie�
 - opisy protokołów komunikacyjnych, złącz
 - opisy płytek ewaluacyjnych, z przykładami wykorzystania i kodem
 - kalkulatory ( LM317, połączenia rezystorów, kondensatorów itd.)
+
+Ewentualne zmiany będą wprowadzane na bieżąco. 
