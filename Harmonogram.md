@@ -3,3 +3,8 @@
 * Pierwsze Activity
 * Początki grafiki
 * Początki MENU
+
+## 31 III
+* Pierwsze kalkulatory
+* Początki słowniczka
+* Kilka Activity
