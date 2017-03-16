@@ -15,3 +15,9 @@
 * Skończone grafiki
 * Skończony słowniczek
 * Dodane kursy
+
+
+## 24 V
+* Skończone kursy
+* Dodane filmy pomocnicze
+* Próba stworzenia symulatora obwodów
