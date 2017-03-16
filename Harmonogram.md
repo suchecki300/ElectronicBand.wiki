@@ -8,3 +8,10 @@
 * Pierwsze kalkulatory
 * Początki słowniczka
 * Kilka Activity
+
+## 27 IV
+* Zrobione wszystkie kalkulatory
+* Zrobione quizy
+* Skończone grafiki
+* Skończony słowniczek
+* Dodane kursy
