@@ -1,8 +1,8 @@
 ## 16 III 
 * Prace koncepcyjne
-* Pierwsze Activity
-* Początki grafiki
-* Początki MENU
+* Pomysł na MENU
+* Pomysł na kalkulatory
+* Do przemyślenia sprawa z symulatorów obwodów
 
 ## 31 III
 * Pierwsze kalkulatory
