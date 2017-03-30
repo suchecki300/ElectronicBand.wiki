@@ -1,7 +1,7 @@
 ## 16 III 
-* Prace koncepcyjne                   --wykonane
-* Pomysł na MENU                      --wykonane
-* Pomysł na kalkulatory               --wykonane
+* Prace koncepcyjne                   _--wykonane_
+* Pomysł na MENU                      _--wykonane_
+* Pomysł na kalkulatory               _--wykonane_
 * Do przemyślenia sprawa z symulatorów obwodów        --wykonane
 
 ## 31 III
