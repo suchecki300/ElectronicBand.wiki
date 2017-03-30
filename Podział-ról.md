@@ -1,11 +1,11 @@
-## Damian Bondaruk
-#### Wygląd +menu
-#### Słowniczek
+#### Damian Bondaruk
+###### Wygląd +menu
+###### Słowniczek
 
-## Emilian Suchecki
-### Kalkulator prosty
-### Więcej aktywności
+### Emilian Suchecki
+##### Kalkulator prosty
+##### Więcej aktywności
 
 
-## Konrad Śledziewski
-### Bramki logiczne
+### Konrad Śledziewski
+##### Bramki logiczne
