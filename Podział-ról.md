@@ -1,6 +1,6 @@
 ## Damian Bondaruk
-### Wygląd +menu
-### Słowniczek
+#### Wygląd +menu
+#### Słowniczek
 
 ## Emilian Suchecki
 ### Kalkulator prosty
