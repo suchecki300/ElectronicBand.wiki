@@ -3,9 +3,9 @@
 ###### Słowniczek
 
 ### Emilian Suchecki
-##### Kalkulator prosty
-##### Więcej aktywności
+###### Kalkulator prosty
+###### Więcej aktywności
 
 
 ### Konrad Śledziewski
-##### Bramki logiczne
+###### Bramki logiczne
