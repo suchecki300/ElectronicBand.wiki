@@ -1,13 +1,13 @@
 ## 16 III 
-* Prace koncepcyjne                 *--wykonane*
-* Pomysł na MENU                      _--wykonane_
-* Pomysł na kalkulatory               _--wykonane_
-* Do przemyślenia sprawa z symulatorów obwodów        --wykonane
+* Prace koncepcyjne                
+* Pomysł na MENU                      
+* Pomysł na kalkulatory               
+* Do przemyślenia sprawa z symulatorów obwodów       
 
 ## 31 III
-* Pierwsze kalkulatory       --wykonane
-* Początki słowniczka        --wykonane
-* Kilka Activity             --wykonane
+* Pierwsze kalkulatory       
+* Początki słowniczka        
+* Kilka Activity             
 
 ## 27 IV
 * Zrobione wszystkie kalkulatory
