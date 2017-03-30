@@ -9,3 +9,4 @@
 
 ### Konrad Śledziewski
 ###### Bramki logiczne
+###### Grafika
