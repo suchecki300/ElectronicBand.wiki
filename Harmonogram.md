@@ -1,5 +1,5 @@
 ## 16 III 
-* Prace koncepcyjne     </br>              _--wykonane_
+* Prace koncepcyjne                 *--wykonane*
 * Pomysł na MENU                      _--wykonane_
 * Pomysł na kalkulatory               _--wykonane_
 * Do przemyślenia sprawa z symulatorów obwodów        --wykonane
