@@ -1,5 +1,5 @@
 ## 16 III 
-* Prace koncepcyjne                   _--wykonane_
+* Prace koncepcyjne     </br>              _--wykonane_
 * Pomysł na MENU                      _--wykonane_
 * Pomysł na kalkulatory               _--wykonane_
 * Do przemyślenia sprawa z symulatorów obwodów        --wykonane
@@ -20,4 +20,4 @@
 ## 24 V
 * Skończone kursy
 * Dodane filmy pomocnicze
-* Próba stworzenia symulatora obwodów
+* Próba stworzenia symulatora obwodów********
