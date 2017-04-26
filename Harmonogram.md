@@ -6,18 +6,19 @@
 
 ## 31 III
 * Pierwsze kalkulatory       
-* Początki słowniczka        
+* Początki teorii        
 * Kilka Activity             
 
 ## 27 IV
 * Zrobione wszystkie kalkulatory
-* Zrobione quizy
-* Skończone grafiki
-* Skończony słowniczek
+* Próba stworzenia symulatora obwodów
+* Poprawiony wygląd
+* Dalsze uzupełnianie teorii
 * Dodane kursy
 
 
 ## 24 V
+* Skończenie teorii
 * Skończone kursy
+* Zrobione quizy
 * Dodane filmy pomocnicze
-* Próba stworzenia symulatora obwodów********
