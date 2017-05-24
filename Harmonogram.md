@@ -20,5 +20,5 @@
 ## 24 V
 * Skończenie teorii
 * Skończone kursy
-* Zrobione quizy
-* Dodane filmy pomocnicze
+* Rozwinięcie edytora schematów
+* Poprawa UI/UX.
