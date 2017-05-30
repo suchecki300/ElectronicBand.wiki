@@ -1,12 +1,14 @@
-#### Damian Bondaruk
-###### Wygląd +menu
-###### Słowniczek
+### Damian Bondaruk
+* UI/UX
+* Teoria
+* Grafiki 
 
 ### Emilian Suchecki
-###### Kalkulator prosty
-###### Więcej aktywności
-
+* Kalkulator prosty
+* Edytor schematów
+* Informacje 
 
 ### Konrad Śledziewski
-###### Bramki logiczne
-###### Grafika
+* Bramki logiczne
+* Kalkulator rezystorów
+* Kursy
