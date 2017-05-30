@@ -6,7 +6,7 @@
 ### Emilian Suchecki
 * Kalkulator prosty
 * Edytor schematów
-* Informacje 
+* Materiały teoretyczne
 
 ### Konrad Śledziewski
 * Bramki logiczne
